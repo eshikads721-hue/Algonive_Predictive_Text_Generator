@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predictive Text Generator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Predictive Text Generator</h1>
+
+    <p class="subtitle">
+        Type a sentence and get next word suggestions.
+    </p>
+
+    <textarea
+        id="sentence"
+        placeholder="Example: I love"
+        rows="5"
+    ></textarea>
+
+    <br>
+
+    <button onclick="predictText()">
+        Predict Next Word
+    </button>
+
+    <button onclick="addSentence()">
+        Add To Dictionary
+    </button>
+
+    <h2>Suggestions</h2>
+
+    <div id="suggestions">
+        No suggestions yet...
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
